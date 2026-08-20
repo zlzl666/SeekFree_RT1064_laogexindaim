@@ -1,0 +1,42 @@
+# =========================================================
+# MDK / Keil project generated files
+# =========================================================
+Objects/
+Listings/
+*.axf
+*.hex
+*.bin
+*.map
+*.lnp
+*.dep
+*.d
+*.o
+*.obj
+*.lst
+*.tmp
+*.bak
+*.log
+*.htm
+*.sct
+*.scvd
+
+# Keep important project files tracked
+!*.uvprojx
+!*.uvoptx
+!*.uvguix.*
+!JLinkSettings.ini
+!*.ini
+
+# =========================================================
+# VS Code / editor
+# =========================================================
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+
+# =========================================================
+# OS files
+# =========================================================
+Thumbs.db
+.DS_Store

@@ -545,8 +545,8 @@ void pit_handler_0(void)
     {
         if(motor_init_flag == 1)
         {
-            Cascade_Control(0.0f, 100.0f, 0.0f);
-            dy1 = 100.0f - curr_y_pos;    
+            Cascade_Control(0.0f, 80.0f, 0.0f);
+            dy1 = 80.0f - curr_y_pos;    
             if(fabs(dy1) < 0.6f)
             {
                 reset_distance_integrator();
