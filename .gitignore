@@ -1,0 +1,28 @@
+# Keil generated output
+project/mdk/Objects/
+project/mdk/Listings/
+project/mdk/*.dep
+project/mdk/*.log
+project/mdk/*.bak
+project/mdk/*.uvguix*
+project/mdk/JLinkLog.txt
+
+# IAR generated output, if the IAR project is opened
+project/iar/settings/
+project/iar/Debug_*/
+
+# Common embedded build artifacts
+*.o
+*.d
+*.axf
+*.map
+*.lnp
+*.elf
+*.hex
+*.bin
+
+# Editor and OS noise
+.vscode/*.log
+.DS_Store
+Thumbs.db
+*.zip

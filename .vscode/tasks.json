@@ -1,0 +1,43 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Keil: Build RT1064",
+            "type": "process",
+            "command": "D:\\k5\\UV4\\UV4.exe",
+            "args": [
+                "-b",
+                "${workspaceFolder}\\project\\mdk\\rt1064.uvprojx",
+                "-t",
+                "nor_sdram_zf_dtcm",
+                "-j0",
+                "-o",
+                "${workspaceFolder}\\project\\mdk\\keil-build.log"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}\\project\\mdk"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Keil: Open RT1064 Project",
+            "type": "process",
+            "command": "D:\\k5\\UV4\\UV4.exe",
+            "args": [
+                "${workspaceFolder}\\project\\mdk\\rt1064.uvprojx"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}\\project\\mdk"
+            },
+            "problemMatcher": []
+        }
+    ]
+}
