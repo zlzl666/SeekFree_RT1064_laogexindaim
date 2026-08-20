@@ -1,4 +1,7 @@
 *** Using Compiler 'V6.14', folder: 'D:\k5\ARM\ARMCLANG\Bin'
 Build target 'nor_sdram_zf_dtcm'
+compiling my_motor.c...
+linking...
+Program Size: Code=72664 RO-data=5612 RW-data=344 ZI-data=13540  
 ".\Objects\rt1064.axf" - 0 Error(s), 0 Warning(s).
-Build Time Elapsed:  00:00:02
+Build Time Elapsed:  00:00:06
